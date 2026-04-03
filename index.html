@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Balimkpibga Sparkles – Eco-Conscious Laundry, Tamale Ghana</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"/>
+  <style>
+    :root{--gd:#1a4a2e;--gm:#2d7a4a;--gl:#4caf76;--cream:#f5f0e8;--gold:#c9a84c;--goll:#f0d080;--td:#1a1a1a;--tm:#5a6a5f;--w:#ffffff;--bg:#e8f5ed}
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--td);overflow-x:hidden}
+
+    /* NAVBAR */
+    .navbar-custom{background:var(--gd);padding:.6rem 2rem;position:fixed;top:0;width:100%;z-index:9999;box-shadow:0 2px 20px rgba(0,0,0,.25);transition:padding .3s}
+    .navbar-custom.shrink{padding:.3rem 2rem}
+    .nav-link-custom{color:rgba(255,255,255,.85)!important;font-size:.88rem;font-weight:500;padding:.5rem 1rem!important;border-radius:4px;transition:all .25s}
+    .nav-link-custom:hover{color:var(--gold)!important;background:rgba(255,255,255,.07)}
+    .nav-cta{background:var(--gold);color:var(--gd)!important;border-radius:50px;font-weight:600;padding:.45rem 1.3rem!important}
+    .nav-cta:hover{background:var(--goll);color:var(--gd)!important}
+
+    /* HERO */
+    .hero{min-height:100vh;background:linear-gradient(135deg,var(--gd) 0%,#0f3020 50%,#1a4a2e 100%);position:relative;display:flex;align-items:center;overflow:hidden}
+    .hero::before{content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%234caf76' fill-opacity='0.06'%3E%3Ccircle cx='30' cy='30' r='4'/%3E%3C/g%3E%3C/svg%3E")}
+    .hbub{position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(76,175,118,.15),transparent 70%);animation:pulse 6s ease-in-out infinite}
+    .hbub:nth-child(1){width:500px;height:500px;top:-100px;right:-100px}
+    .hbub:nth-child(2){width:300px;height:300px;bottom:50px;left:-50px;animation-delay:2s}
+    .hbub:nth-child(3){width:200px;height:200px;top:40%;right:20%;animation-delay:4s}
+    @keyframes pulse{0%,100%{transform:scale(1);opacity:.5}50%{transform:scale(1.1);opacity:1}}
+    .hero-content{position:relative;z-index:2;padding:8rem 0 4rem}
+    .hero-tag{display:inline-block;background:rgba(201,168,76,.2);color:var(--gold);border:1px solid rgba(201,168,76,.4);border-radius:50px;padding:.35rem 1rem;font-size:.78rem;letter-spacing:2px;text-transform:uppercase;margin-bottom:1.5rem}
+    .hero h1{font-family:'Playfair Display',serif;font-size:clamp(2.5rem,5.5vw,4.5rem);color:#fff;font-weight:900;line-height:1.15;margin-bottom:1.5rem}
+    .hero h1 span{color:var(--gold);font-style:italic}
+    .hero-desc{color:rgba(255,255,255,.72);font-size:1.05rem;max-width:520px;line-height:1.8;margin-bottom:2.5rem}
+    .btn-p{background:var(--gold);color:var(--gd);border:none;border-radius:50px;padding:.85rem 2.2rem;font-weight:700;font-size:1rem;cursor:pointer;transition:all .3s;text-decoration:none;display:inline-block}
+    .btn-p:hover{background:var(--goll);transform:translateY(-2px);box-shadow:0 8px 25px rgba(201,168,76,.4);color:var(--gd)}
+    .btn-o{background:transparent;color:rgba(255,255,255,.85);border:1.5px solid rgba(255,255,255,.35);border-radius:50px;padding:.85rem 2.2rem;font-weight:500;font-size:1rem;cursor:pointer;transition:all .3s;text-decoration:none;display:inline-block}
+    .btn-o:hover{border-color:var(--gold);color:var(--gold)}
+    .hero-visual{display:flex;justify-content:center;align-items:center}
+    .icon-wrap{width:320px;height:320px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:50%;display:flex;align-items:center;justify-content:center;position:relative;animation:float 5s ease-in-out infinite}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-18px)}}
+    .icon-wrap i{font-size:6.5rem;color:var(--gold);opacity:.9}
+    .obadge{position:absolute;background:#fff;border-radius:12px;padding:.6rem 1rem;display:flex;align-items:center;gap:.5rem;font-size:.8rem;font-weight:600;box-shadow:0 6px 20px rgba(0,0,0,.15);animation:float 5s ease-in-out infinite}
+    .obadge i{color:var(--gm);font-size:1rem}
+    .obadge:nth-child(2){top:20px;right:-20px;animation-delay:1s}
+    .obadge:nth-child(3){bottom:40px;left:-30px;animation-delay:2s}
+    .obadge:nth-child(4){top:50%;right:-50px;animation-delay:3s}
+
+    /* SECTIONS */
+    section{padding:5rem 0}
+    .slabel{display:inline-block;background:var(--bg);color:var(--gm);border-radius:50px;padding:.3rem .9rem;font-size:.75rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;margin-bottom:.8rem}
+    .stitle{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,3.5vw,2.6rem);font-weight:800;color:var(--gd);line-height:1.2;margin-bottom:1rem}
+    .stitle span{color:var(--gm);font-style:italic}
+    .sdesc{color:var(--tm);font-size:1rem;line-height:1.8;max-width:580px}
+
+    /* STATS */
+    .stats-band{background:var(--gd);padding:3rem 0}
+    .stat-item{text-align:center;padding:1rem}
+    .stat-num{font-family:'Playfair Display',serif;font-size:2.8rem;font-weight:900;color:var(--gold);display:block}
+    .stat-label{color:rgba(255,255,255,.65);font-size:.85rem;letter-spacing:1px;text-transform:uppercase}
+
+    /* SERVICES */
+    #services{background:var(--w)}
+    .scard{background:var(--cream);border-radius:20px;padding:2rem;border:1px solid rgba(45,122,74,.1);transition:all .35s;height:100%}
+    .scard:hover{transform:translateY(-6px);box-shadow:0 20px 50px rgba(26,74,46,.12);border-color:var(--gl)}
+    .sicon{width:60px;height:60px;background:linear-gradient(135deg,var(--gm),var(--gl));border-radius:16px;display:flex;align-items:center;justify-content:center;margin-bottom:1.2rem}
+    .sicon i{font-size:1.5rem;color:#fff}
+    .scard h5{font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:700;color:var(--gd);margin-bottom:.5rem}
+    .scard p{color:var(--tm);font-size:.9rem;line-height:1.7}
+    .ebadge{display:inline-block;background:var(--bg);color:var(--gm);font-size:.72rem;font-weight:600;padding:.2rem .6rem;border-radius:50px;margin-top:.8rem}
+
+    /* WHY */
+    #why{background:var(--cream)}
+    .wcard{display:flex;gap:1.2rem;align-items:flex-start;background:var(--w);border-radius:16px;padding:1.5rem;border:1px solid rgba(45,122,74,.08);transition:box-shadow .3s;margin-bottom:1.2rem}
+    .wcard:hover{box-shadow:0 10px 30px rgba(26,74,46,.1)}
+    .wnum{width:44px;height:44px;min-width:44px;background:linear-gradient(135deg,var(--gd),var(--gm));color:#fff;border-radius:12px;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-weight:700;font-size:1.1rem}
+    .wcard h6{font-weight:700;color:var(--gd);margin-bottom:.3rem}
+    .wcard p{color:var(--tm);font-size:.88rem;margin:0}
+
+    /* REGISTER */
+    #register{background:var(--gd)}
+    .rcard{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:24px;padding:3rem}
+    .rtitle{font-family:'Playfair Display',serif;color:#fff;font-size:2rem;font-weight:700;margin-bottom:.5rem}
+    .rsub{color:rgba(255,255,255,.6);margin-bottom:2rem;font-size:.95rem}
+    .flabel{color:rgba(255,255,255,.75);font-size:.85rem;font-weight:500;margin-bottom:.4rem;display:block}
+    .finput{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);border-radius:10px;padding:.75rem 1rem;color:#fff;font-size:.92rem;width:100%;transition:border-color .25s,background .25s;font-family:'DM Sans',sans-serif}
+    .finput::placeholder{color:rgba(255,255,255,.35)}
+    .finput:focus{outline:none;border-color:var(--gold);background:rgba(255,255,255,.12)}
+    .finput option{background:var(--gd);color:#fff}
+    .bsubmit{background:linear-gradient(135deg,var(--gold),#e8c050);color:var(--gd);font-weight:700;border:none;border-radius:50px;padding:.9rem 2.5rem;font-size:1rem;cursor:pointer;transition:all .3s;font-family:'DM Sans',sans-serif}
+    .bsubmit:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(201,168,76,.4)}
+    .fsuccess{display:none;background:rgba(76,175,118,.15);border:1px solid var(--gl);color:#a8e6c0;border-radius:12px;padding:1.2rem 1.5rem;text-align:center;margin-top:1.5rem}
+
+    /* CONTACT */
+    #contact{background:var(--w)}
+    .ccard{background:var(--cream);border-radius:20px;padding:2rem;height:100%;border:1px solid rgba(45,122,74,.1);transition:box-shadow .3s;text-align:center}
+    .ccard:hover{box-shadow:0 10px 30px rgba(26,74,46,.08)}
+    .cicon{width:56px;height:56px;background:var(--bg);border-radius:16px;display:flex;align-items:center;justify-content:center;margin:0 auto 1rem}
+    .cicon i{font-size:1.4rem;color:var(--gm)}
+    .ccard h6{font-weight:700;color:var(--gd);margin-bottom:.5rem;font-size:1rem}
+    .ccard p{color:var(--tm);font-size:.9rem;line-height:1.8;margin:0}
+    .ccard a{color:var(--gm);text-decoration:none;font-weight:500}
+    .ccard a:hover{color:var(--gd)}
+    .hours-card{background:var(--cream);border-radius:16px;padding:2rem;border:1px solid rgba(45,122,74,.1);border-left:4px solid var(--gm)}
+
+    /* FOOTER */
+    footer{background:#0e2e1c;color:rgba(255,255,255,.6);padding:3rem 0 1.5rem}
+    .flogo{font-family:'Playfair Display',serif;font-size:1.4rem;color:var(--gold);font-weight:700;display:block;margin-bottom:.4rem}
+    .fdesc{font-size:.82rem;color:rgba(255,255,255,.4);max-width:340px;margin:0 auto 1.5rem;line-height:1.7}
+    .flinks a{color:rgba(255,255,255,.55);text-decoration:none;margin:0 .75rem;font-size:.85rem;transition:color .2s}
+    .flinks a:hover{color:var(--gold)}
+    .fbottom{font-size:.75rem;opacity:.4;margin-top:.8rem}
+    .sbtn{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.08);color:rgba(255,255,255,.7);font-size:.95rem;transition:all .25s;text-decoration:none;margin:0 .25rem}
+    .sbtn:hover{background:var(--gold);color:var(--gd)}
+
+    /* WHATSAPP */
+    .wa-btn{position:fixed;bottom:28px;right:28px;width:60px;height:60px;background:#25d366;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:10000;box-shadow:0 6px 25px rgba(37,211,102,.5);transition:transform .3s,box-shadow .3s}
+    .wa-btn:hover{transform:scale(1.1);box-shadow:0 10px 35px rgba(37,211,102,.6)}
+    .wa-btn i{font-size:1.8rem;color:#fff}
+    .wa-ring{position:absolute;inset:-4px;border-radius:50%;border:2px solid rgba(37,211,102,.5);animation:ring 2s ease-out infinite}
+    @keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.5);opacity:0}}
+    .wa-box{position:fixed;bottom:110px;right:28px;width:340px;background:#fff;border-radius:20px;box-shadow:0 20px 60px rgba(0,0,0,.18);z-index:9999;overflow:hidden;transform:scale(0) translateY(20px);transform-origin:bottom right;opacity:0;transition:transform .35s cubic-bezier(.34,1.56,.64,1),opacity .3s}
+    .wa-box.open{transform:scale(1) translateY(0);opacity:1}
+    .wa-head{background:linear-gradient(135deg,#128c7e,#075e54);color:#fff;padding:1.2rem 1.5rem;display:flex;align-items:center;gap:1rem}
+    .wa-av{width:46px;height:46px;background:rgba(255,255,255,.2);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.3rem}
+    .wa-head h6{margin:0;font-weight:700;font-size:.95rem}
+    .wa-status{font-size:.75rem;opacity:.8;display:flex;align-items:center;gap:.3rem}
+    .wa-status::before{content:'';width:7px;height:7px;background:#4cd964;border-radius:50%;display:inline-block}
+    .wa-x{margin-left:auto;background:none;border:none;color:#fff;cursor:pointer;font-size:1.1rem;opacity:.7}
+    .wa-x:hover{opacity:1}
+    .wa-body{padding:1.2rem 1.2rem .5rem;background:#e5ddd5;min-height:100px}
+    .wa-bub{background:#fff;border-radius:0 12px 12px 12px;padding:.8rem 1rem;font-size:.88rem;line-height:1.6;max-width:90%;box-shadow:0 1px 3px rgba(0,0,0,.1)}
+    .wa-time{font-size:.7rem;color:#999;text-align:right;margin-top:.3rem}
+    .wa-form{padding:1rem 1.2rem 1.2rem;background:#f0f0f0}
+    .wa-form label{font-size:.78rem;color:#555;font-weight:600;display:block;margin-bottom:.3rem}
+    .wa-form input,.wa-form textarea{width:100%;border:1.5px solid #ddd;border-radius:10px;padding:.55rem .8rem;font-size:.88rem;font-family:'DM Sans',sans-serif;margin-bottom:.7rem;transition:border-color .2s;background:#fff;resize:none}
+    .wa-form input:focus,.wa-form textarea:focus{outline:none;border-color:#25d366}
+    .wa-send{width:100%;background:#25d366;color:#fff;border:none;border-radius:50px;padding:.7rem;font-size:.9rem;font-weight:700;cursor:pointer;transition:background .2s;display:flex;align-items:center;justify-content:center;gap:.5rem;font-family:'DM Sans',sans-serif}
+    .wa-send:hover{background:#1ebe57}
+
+    @media(max-width:991px){.hero-visual{display:none}}
+    @media(max-width:768px){.wa-box{width:calc(100vw - 40px);right:20px}.rcard{padding:1.5rem}}
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar-custom navbar navbar-expand-lg" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand" href="#">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 155" style="height:58px;width:auto;display:block;">
+        <defs><style>
+          .lb{font-family:"Arial Rounded MT Bold",Arial,sans-serif;font-size:78px;font-weight:900;fill:#f9d923;stroke:#1a3a5c;stroke-width:4;paint-order:stroke fill}
+          .ls1{font-family:"Arial Rounded MT Bold",Arial,sans-serif;font-size:78px;font-weight:900;fill:#4ec6f0;stroke:#1a3a5c;stroke-width:4;paint-order:stroke fill}
+          .lp{font-family:"Arial Rounded MT Bold",Arial,sans-serif;font-size:78px;font-weight:900;fill:#a3e635;stroke:#1a3a5c;stroke-width:4;paint-order:stroke fill}
+          .la{font-family:"Arial Rounded MT Bold",Arial,sans-serif;font-size:78px;font-weight:900;fill:#e879f9;stroke:#1a3a5c;stroke-width:4;paint-order:stroke fill}
+          .lr{font-family:"Arial Rounded MT Bold",Arial,sans-serif;font-size:78px;font-weight:900;fill:#fb923c;stroke:#1a3a5c;stroke-width:4;paint-order:stroke fill}
+          .lk{font-family:"Arial Rounded MT Bold",Arial,sans-serif;font-size:78px;font-weight:900;fill:#4ec6f0;stroke:#1a3a5c;stroke-width:4;paint-order:stroke fill}
+          .ll{font-family:"Arial Rounded MT Bold",Arial,sans-serif;font-size:78px;font-weight:900;fill:#f9d923;stroke:#1a3a5c;stroke-width:4;paint-order:stroke fill}
+          .le{font-family:"Arial Rounded MT Bold",Arial,sans-serif;font-size:78px;font-weight:900;fill:#a3e635;stroke:#1a3a5c;stroke-width:4;paint-order:stroke fill}
+          .ls2{font-family:"Arial Rounded MT Bold",Arial,sans-serif;font-size:78px;font-weight:900;fill:#f97b4f;stroke:#1a3a5c;stroke-width:4;paint-order:stroke fill}
+          .tag{font-family:Georgia,serif;font-size:16px;font-style:italic;font-weight:bold;fill:#f9d923}
+          .bub{fill:none;stroke:#7dd8f8;stroke-width:1.2;opacity:.65}
+          .bub2{fill:#c8eefa;opacity:.35}
+          .sp{fill:#f9d923}
+        </style></defs>
+        <circle class="bub2" cx="22" cy="18" r="7"/><circle class="bub" cx="22" cy="18" r="7"/>
+        <circle class="bub2" cx="40" cy="8" r="4"/><circle class="bub" cx="40" cy="8" r="4"/>
+        <circle class="bub2" cx="504" cy="14" r="6"/><circle class="bub" cx="504" cy="14" r="6"/>
+        <circle class="bub2" cx="526" cy="6" r="4"/><circle class="bub" cx="526" cy="6" r="4"/>
+        <circle class="bub2" cx="538" cy="26" r="5"/><circle class="bub" cx="538" cy="26" r="5"/>
+        <polygon class="sp" points="10,3 11.4,7.5 16,7.5 12.5,10 13.9,14.5 10,12 6.1,14.5 7.5,10 4,7.5 8.6,7.5" opacity=".9"/>
+        <polygon class="sp" points="540,3 541.4,7.5 546,7.5 542.5,10 543.9,14.5 540,12 536.1,14.5 537.5,10 534,7.5 538.6,7.5" opacity=".9"/>
+        <text class="lb"  x="28" y="96">B</text>
+        <text class="ls1" x="80" y="96">S</text>
+        <text class="lp"  x="126" y="96">p</text>
+        <text class="la"  x="170" y="96">a</text>
+        <text class="lr"  x="212" y="96">r</text>
+        <text class="lk"  x="238" y="96">k</text>
+        <text class="ll"  x="280" y="96">l</text>
+        <text class="le"  x="298" y="96">e</text>
+        <text class="ls2" x="342" y="96">s</text>
+        <circle fill="white" cx="56" cy="46" r="4.5" opacity=".5"/>
+        <circle fill="white" cx="96" cy="44" r="3" opacity=".4"/>
+        <text class="tag" x="196" y="128" text-anchor="middle">Executive Laundry for all</text>
+      </svg>
+    </a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" style="color:white">
+      <i class="fas fa-bars"></i>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
+        <li class="nav-item"><a class="nav-link nav-link-custom" href="#services">Services</a></li>
+        <li class="nav-item"><a class="nav-link nav-link-custom" href="#why">Why Us</a></li>
+        <li class="nav-item"><a class="nav-link nav-link-custom" href="#register">Register</a></li>
+        <li class="nav-item"><a class="nav-link nav-link-custom" href="#contact">Contact</a></li>
+        <li class="nav-item"><a class="nav-link nav-link-custom nav-cta" href="#register"><i class="fas fa-user-plus me-1"></i>Get Started</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hbub"></div><div class="hbub"></div><div class="hbub"></div>
+  <div class="container hero-content">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <div class="hero-tag"><i class="fas fa-leaf me-1"></i> 100% Eco-Friendly</div>
+        <h1>Clean Clothes,<br><span>Fresh Confidence</span></h1>
+        <p class="hero-desc">Professional laundry &amp; garment care in Tamale, Northern Ghana — using eco-friendly detergents and energy-efficient machines for a cleaner tomorrow.</p>
+        <div class="d-flex gap-3 flex-wrap">
+          <a href="#register" class="btn-p"><i class="fas fa-user-plus me-2"></i>Register as Client</a>
+          <a href="#services" class="btn-o"><i class="fas fa-list me-2"></i>Our Services</a>
+        </div>
+      </div>
+      <div class="col-lg-6 hero-visual">
+        <div class="icon-wrap">
+          <i class="fas fa-tshirt"></i>
+          <div class="obadge"><i class="fas fa-leaf"></i>Eco Detergents</div>
+          <div class="obadge"><i class="fas fa-truck"></i>Free Pickup</div>
+          <div class="obadge"><i class="fas fa-star"></i>Top Rated</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-band">
+  <div class="container">
+    <div class="row g-3 text-center">
+      <div class="col-6 col-md-3 stat-item"><span class="stat-num">500+</span><span class="stat-label">Happy Clients</span></div>
+      <div class="col-6 col-md-3 stat-item"><span class="stat-num">100%</span><span class="stat-label">Eco-Friendly</span></div>
+      <div class="col-6 col-md-3 stat-item"><span class="stat-num">6</span><span class="stat-label">Core Services</span></div>
+      <div class="col-6 col-md-3 stat-item"><span class="stat-num">24h</span><span class="stat-label">Turnaround</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="container">
+    <div class="text-center mb-5">
+      <span class="slabel">What We Offer</span>
+      <h2 class="stitle">Complete <span>Garment Care</span> Solutions</h2>
+      <p class="sdesc mx-auto">From everyday washing to delicate stain removal — we handle it all with eco-conscious methods right here in Tamale.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4">
+        <div class="scard">
+          <div class="sicon"><i class="fas fa-soap"></i></div>
+          <h5>Washing &amp; Rinsing</h5>
+          <p>Thorough machine and hand washing with plant-based, skin-safe eco-detergents — tough on dirt but gentle on your fabrics and the environment.</p>
+          <span class="ebadge"><i class="fas fa-leaf me-1"></i>Eco Certified</span>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="scard">
+          <div class="sicon"><i class="fas fa-wind"></i></div>
+          <h5>Drying</h5>
+          <p>Energy-efficient drying using low-power machines and solar-assisted air drying to protect your fabrics and reduce your carbon footprint.</p>
+          <span class="ebadge"><i class="fas fa-bolt me-1"></i>Energy Efficient</span>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="scard">
+          <div class="sicon"><i class="fas fa-fire-alt"></i></div>
+          <h5>Ironing &amp; Pressing</h5>
+          <p>Professional pressing that leaves every garment crisp, perfectly smooth and ready for any occasion — business meeting or casual outing.</p>
+          <span class="ebadge"><i class="fas fa-check me-1"></i>Wrinkle-Free</span>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="scard">
+          <div class="sicon"><i class="fas fa-box-open"></i></div>
+          <h5>Folding &amp; Packaging</h5>
+          <p>Neatly folded and packaged in eco-friendly bags, delivered back to you in perfect condition — zero plastic, zero mess, zero worry.</p>
+          <span class="ebadge"><i class="fas fa-recycle me-1"></i>Zero Plastic</span>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="scard">
+          <div class="sicon"><i class="fas fa-magic"></i></div>
+          <h5>Stain Removal</h5>
+          <p>Stubborn stains on wedding gowns, uniforms, or everyday wear? Our specialist stain treatment restores your garments to like-new condition.</p>
+          <span class="ebadge"><i class="fas fa-star me-1"></i>Specialist Care</span>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="scard">
+          <div class="sicon"><i class="fas fa-motorcycle"></i></div>
+          <h5>Pickup &amp; Delivery</h5>
+          <p>Convenient door-to-door pickup and delivery across Tamale. Schedule your preferred day and we handle the rest — no hassle, no stress.</p>
+          <span class="ebadge"><i class="fas fa-calendar me-1"></i>Scheduled Days</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section id="why">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-5">
+        <span class="slabel">Why Choose Us</span>
+        <h2 class="stitle">Clean Clothes.<br><span>Cleaner Planet.</span></h2>
+        <p class="sdesc">We're more than a laundry service — we're your eco-conscious garment care partner in the heart of Tamale's Northern Region.</p>
+        <div class="mt-4 d-flex gap-3 flex-wrap">
+          <a href="#register" class="btn-p">Get Started Today</a>
+          <a href="tel:+233244961493" class="btn-o"><i class="fas fa-phone me-2"></i>Call Us Now</a>
+        </div>
+      </div>
+      <div class="col-lg-7">
+        <div class="wcard">
+          <div class="wnum">01</div>
+          <div><h6>100% Eco-Friendly Products</h6><p>We use only plant-based, biodegradable detergents certified safe for your skin and the environment. No harsh chemicals, ever.</p></div>
+        </div>
+        <div class="wcard">
+          <div class="wnum">02</div>
+          <div><h6>Energy-Efficient Machines</h6><p>Our machines consume significantly less energy than standard washers, lowering our environmental footprint with every load we clean.</p></div>
+        </div>
+        <div class="wcard">
+          <div class="wnum">03</div>
+          <div><h6>Reliable Pickup &amp; Delivery</h6><p>We respect your time. Choose your preferred pickup day and we collect and deliver on schedule — rain or shine, every time.</p></div>
+        </div>
+        <div class="wcard">
+          <div class="wnum">04</div>
+          <div><h6>Trusted by the Community</h6><p>With hundreds of satisfied clients across Kanvilli Tuunayili and Tamale, our reputation for quality and reliability speaks for itself.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REGISTRATION -->
+<section id="register">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <div class="rcard">
+          <div class="text-center mb-4">
+            <span class="slabel" style="background:rgba(76,175,118,.15);color:#7de8a8;">New Client</span>
+            <h2 class="rtitle">Client Registration Form</h2>
+            <p class="rsub">Join our growing family of eco-conscious clients. Fill the form and we'll reach out to confirm your schedule.</p>
+          </div>
+          <form id="clientForm">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="flabel" for="clientName"><i class="fas fa-user me-1"></i> Full Name</label>
+                <input type="text" id="clientName" class="finput" placeholder="Your full name" required/>
+              </div>
+              <div class="col-md-6">
+                <label class="flabel" for="clientContact"><i class="fas fa-phone me-1"></i> Contact Number</label>
+                <input type="tel" id="clientContact" class="finput" placeholder="e.g. 0244 123 456" required/>
+              </div>
+              <div class="col-12">
+                <label class="flabel" for="clientLocation"><i class="fas fa-map-marker-alt me-1"></i> Location &amp; Popular Landmark</label>
+                <input type="text" id="clientLocation" class="finput" placeholder="e.g. Near Kanvilli Market, opposite the mosque" required/>
+              </div>
+              <div class="col-12">
+                <label class="flabel" for="pickupDay"><i class="fas fa-calendar-alt me-1"></i> Preferred Pickup / Cleaning Day</label>
+                <select id="pickupDay" class="finput" required>
+                  <option value="" disabled selected>Select your preferred day</option>
+                  <option>Monday</option><option>Tuesday</option><option>Wednesday</option>
+                  <option>Thursday</option><option>Friday</option><option>Saturday</option>
+                </select>
+              </div>
+              <div class="col-12 text-center mt-3">
+                <button type="submit" class="bsubmit"><i class="fas fa-paper-plane me-2"></i>Submit Registration</button>
+              </div>
+            </div>
+          </form>
+          <div class="fsuccess" id="formSuccess">
+            <i class="fas fa-check-circle me-2" style="font-size:1.3rem"></i>
+            <strong>Registration Successful!</strong><br>
+            Thank you for joining Balimkpibga Sparkles. We'll reach out shortly to confirm your pickup schedule.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="text-center mb-5">
+      <span class="slabel">Get In Touch</span>
+      <h2 class="stitle">We're Right <span>Here for You</span></h2>
+      <p class="sdesc mx-auto">Have questions or need a custom service? Reach out — we're always happy to help.</p>
+    </div>
+    <div class="row g-4 justify-content-center mb-4">
+      <div class="col-md-4">
+        <div class="ccard">
+          <div class="cicon"><i class="fas fa-map-marker-alt"></i></div>
+          <h6>Our Location</h6>
+          <p>Kanvilli Tuunayili, Tamale<br>Northern Region, Ghana</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="ccard">
+          <div class="cicon"><i class="fab fa-whatsapp"></i></div>
+          <h6>Call / WhatsApp Us</h6>
+          <p><a href="tel:+233244961493">0244 961 493</a><br><a href="tel:+233500024969">0500 024 969</a></p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="ccard">
+          <div class="cicon"><i class="fas fa-envelope"></i></div>
+          <h6>Email Us</h6>
+          <p><a href="mailto:alhassanmnapodoo12@gmail.com">alhassanmnapodoo12<br>@gmail.com</a></p>
+        </div>
+      </div>
+    </div>
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <div class="hours-card">
+          <h6 style="font-size:1.05rem;color:#1a4a2e;margin-bottom:1.2rem;"><i class="fas fa-clock me-2" style="color:#2d7a4a"></i>Operating Hours</h6>
+          <div class="row g-3">
+            <div class="col-6 col-md-3"><strong style="color:#1a4a2e;display:block;margin-bottom:.2rem">Mon – Fri</strong><span style="color:#5a6a5f;font-size:.9rem">7:00 AM – 7:00 PM</span></div>
+            <div class="col-6 col-md-3"><strong style="color:#1a4a2e;display:block;margin-bottom:.2rem">Saturday</strong><span style="color:#5a6a5f;font-size:.9rem">8:00 AM – 5:00 PM</span></div>
+            <div class="col-6 col-md-3"><strong style="color:#1a4a2e;display:block;margin-bottom:.2rem">Sunday</strong><span style="color:#5a6a5f;font-size:.9rem">Closed</span></div>
+            <div class="col-6 col-md-3"><strong style="color:#1a4a2e;display:block;margin-bottom:.2rem">Public Holidays</strong><span style="color:#5a6a5f;font-size:.9rem">By Appointment</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container text-center">
+    <span class="flogo">Balimkpibga Sparkles</span>
+    <p class="fdesc">Eco-Conscious Executive Laundry for All &middot; Kanvilli Tuunayili, Tamale, Northern Region, Ghana</p>
+    <div class="mb-3">
+      <a href="https://wa.me/233244961493" class="sbtn" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+      <a href="mailto:alhassanmnapodoo12@gmail.com" class="sbtn" title="Email"><i class="fas fa-envelope"></i></a>
+      <a href="tel:+233244961493" class="sbtn" title="Call"><i class="fas fa-phone"></i></a>
+    </div>
+    <div class="flinks mb-3">
+      <a href="#home">Home</a><a href="#services">Services</a><a href="#why">Why Us</a><a href="#register">Register</a><a href="#contact">Contact</a>
+    </div>
+    <hr style="border-color:rgba(255,255,255,.08);margin:1.2rem 0"/>
+    <p class="fbottom">&copy; 2025 Balimkpibga Sparkles. All rights reserved. Proudly serving Tamale, Ghana.</p>
+  </div>
+</footer>
+
+<!-- WHATSAPP WIDGET -->
+<div class="wa-btn" id="waLauncher">
+  <div class="wa-ring"></div>
+  <i class="fab fa-whatsapp"></i>
+</div>
+<div class="wa-box" id="waChatBox">
+  <div class="wa-head">
+    <div class="wa-av"><i class="fab fa-whatsapp"></i></div>
+    <div>
+      <h6>Balimkpibga Sparkles</h6>
+      <div class="wa-status">Online now</div>
+    </div>
+    <button class="wa-x" id="waClose"><i class="fas fa-times"></i></button>
+  </div>
+  <div class="wa-body">
+    <div class="wa-bub">
+      👋 Hi! Welcome to <strong>Balimkpibga Sparkles</strong>.<br><br>
+      Send us a message and we'll reply on WhatsApp right away! 🌿✨
+      <div class="wa-time" id="waBubbleTime"></div>
+    </div>
+  </div>
+  <div class="wa-form">
+    <label for="waName">Your Name</label>
+    <input type="text" id="waName" placeholder="e.g. Amina Fuseini"/>
+    <label for="waMsg">Your Message</label>
+    <textarea id="waMsg" rows="2" placeholder="Hi! I'd like to enquire about your services..."></textarea>
+    <button class="wa-send" id="waSendBtn">
+      <i class="fab fa-whatsapp" style="font-size:1.1rem"></i> Chat on WhatsApp
+    </button>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+<script>
+  window.addEventListener('scroll', function() {
+    document.getElementById('mainNav').classList.toggle('shrink', window.scrollY > 60);
+  });
+
+  document.getElementById('clientForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    var n = document.getElementById('clientName').value.trim();
+    var c = document.getElementById('clientContact').value.trim();
+    var l = document.getElementById('clientLocation').value.trim();
+    var d = document.getElementById('pickupDay').value;
+    if (!n || !c || !l || !d) return;
+    var msg = encodeURIComponent(
+      '\u{1F33F} *New Client Registration \u2013 Balimkpibga Sparkles*\n\n' +
+      '\u{1F464} Name: ' + n + '\n' +
+      '\u{1F4DE} Contact: ' + c + '\n' +
+      '\u{1F4CD} Location: ' + l + '\n' +
+      '\u{1F4C5} Preferred Day: ' + d
+    );
+    window.open('https://wa.me/233244961493?text=' + msg, '_blank');
+    this.style.display = 'none';
+    document.getElementById('formSuccess').style.display = 'block';
+  });
+
+  var wL = document.getElementById('waLauncher');
+  var wB = document.getElementById('waChatBox');
+  document.getElementById('waBubbleTime').textContent =
+    new Date().toLocaleTimeString([], {hour:'2-digit', minute:'2-digit'});
+  wL.addEventListener('click', function() { wB.classList.toggle('open'); });
+  document.getElementById('waClose').addEventListener('click', function() { wB.classList.remove('open'); });
+  document.getElementById('waSendBtn').addEventListener('click', function() {
+    var n = document.getElementById('waName').value.trim();
+    var m = document.getElementById('waMsg').value.trim();
+    var t = (n ? 'Hi, I am ' + n + '. ' : '') + (m || 'Hi! I would like to enquire about your services.');
+    window.open('https://wa.me/233244961493?text=' + encodeURIComponent(t), '_blank');
+  });
+</script>
+</body>
+</html>
